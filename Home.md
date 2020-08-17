@@ -9,7 +9,7 @@ Welcome to the foo wiki!
 7. If node project, `npm init` and follow instructions in terminal
 8. `npm install --save-dev sass`
 9. `"sass": "node-sass scss/main.scss css/style.css -w"` (add to package.json file)
-10. Create css and scss files ("mkdir css" type in terminal - example) 
+10. Create css and scss files (`"mkdir css"` type in terminal - example) 
 9. If using **vue.js** ... `npm install vue` (will add vue as dependency is .json.)
 10. `git status`, `git add .`, `git commit -m "initialized nodejs and vuejs"`, `git push`. 
 11. create issues (if required)
