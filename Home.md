@@ -7,7 +7,7 @@ Welcome to the foo wiki!
 5. 2nd link from github for initializing repo
 6. If node project, create .gitignore for node
 7. If node project, `npm init` and follow instructions in terminal
-8. npm install --save-dev sass
+8. `npm install --save-dev sass`
 9. If using **vue.js** ... `npm install vue` (will add vue as dependency is .json.)
 10. `git status`, `git add .`, `git commit -m "initialized nodejs and vuejs"`, `git push`. 
 11. create issues (if required)
