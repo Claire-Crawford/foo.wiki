@@ -8,5 +8,5 @@ Welcome to the foo wiki!
 6. If node project, create .gitignore for node
 7. If node project, `npm init` and follow instructions in terminal
 8. If using **vue.js** ... `npm install vue` (will add vue as dependency is .json.)
-9. git status, git add ., git commit, git push. 
+9. `git status`, `git add .`, `git commit -m "initialized nodejs and vuejs"`, `git push`. 
 10. create issues (if required)
